@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I’m Aditya Mishra 👋
 
-<!--
-**aditya-mishra-ds/aditya-mishra-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Fourth-Year B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+🎯 Aspiring Data Scientist | Data Analytics | AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+* 🌱 Currently learning Python and Data Science fundamentals.
+* 📊 Interested in Data Analytics and Data Science.
+* 🤖 Exploring Artificial Intelligence and Machine Learning.
+* 💡 Focused on building practical skills and real-world projects.
+* 🚀 Working towards becoming a Data Scientist.
+
+Skills
+
+* Python (Beginner)
+* Microsoft Excel
+* Microsoft Office
+* Tally
+
+Career Interests
+
+* Data Science
+* Data Analytics
+* Artificial Intelligence
+* Machine Learning
+* Generative AI
+
+Connect With Me
+
+* GitHub: https://github.com/aditya-mishra-ds
+* LinkedIn: https://linkedin.com/in/aditya-mishra-dsai
